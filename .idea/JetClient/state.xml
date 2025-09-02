@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JetClientState">
+    <option name="draftsState">
+      <draftsState>
+        <option name="requests">
+          <list>
+            <requestState>
+              <option name="id" value="7c0b2c6a-3869-4362-84bc-e4d8ade4315d" />
+              <option name="method" value="GET" />
+              <option name="name" value="Draft" />
+              <option name="queryParams">
+                <list>
+                  <queryParamState>
+                    <option name="key" value="cep" />
+                    <option name="value" value="95096-390" />
+                  </queryParamState>
+                </list>
+              </option>
+              <option name="url" value="http://localhost:8080?cep=95096-390" />
+            </requestState>
+          </list>
+        </option>
+      </draftsState>
+    </option>
+    <option name="id" value="0c645725-eeec-4398-9d24-b47384cccd9d" />
+    <option name="version" value="6" />
+  </component>
+</project>

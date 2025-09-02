@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="History">
+    <option name="requestHistoryStates">
+      <list>
+        <requestHistoryState>
+          <option name="dateTime" value="1756767968790" />
+          <option name="id" value="5f0b72a4-59b7-4f1b-bb91-580fe5428632" />
+          <option name="request">
+            <requestState>
+              <option name="id" value="7c0b2c6a-3869-4362-84bc-e4d8ade4315d" />
+              <option name="method" value="GET" />
+              <option name="name" value="Draft" />
+              <option name="queryParams">
+                <list>
+                  <queryParamState>
+                    <option name="key" value="cep" />
+                    <option name="value" value="95096-390" />
+                  </queryParamState>
+                </list>
+              </option>
+              <option name="url" value="http://localhost:8080?cep=95096-390" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJjZXAiOiI5NTA5Ni0zOTAiLCJsb2dyYWRvdXJvIjoiUnVhIFNhbnRvcyBMZW1vcyIsImNvbXBsZW1lbnRvIjoiIiwiYmFpcnJvIjoiS2F5c2VyIiwibG9jYWxpZGFkZSI6IkNheGlhcyBkbyBTdWwiLCJ1ZiI6IlJTIiwidW5pZGFkZSI6IiIsImliZ2UiOiI0MzA1MTA4IiwiZ2lhIjoiIn0K" />
+              <option name="bodyString" value="{&#10;  &quot;cep&quot;: &quot;95096-390&quot;,&#10;  &quot;logradouro&quot;: &quot;Rua Santos Lemos&quot;,&#10;  &quot;complemento&quot;: &quot;&quot;,&#10;  &quot;bairro&quot;: &quot;Kayser&quot;,&#10;  &quot;localidade&quot;: &quot;Caxias do Sul&quot;,&#10;  &quot;uf&quot;: &quot;RS&quot;,&#10;  &quot;unidade&quot;: &quot;&quot;,&#10;  &quot;ibge&quot;: &quot;4305108&quot;,&#10;  &quot;gia&quot;: &quot;&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="128" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 01 Sep 2025 23:06:08 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Length" />
+                    <option name="value" value="165" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="5f0b72a4-59b7-4f1b-bb91-580fe5428632" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;cep&quot;:&quot;95096-390&quot;,&quot;logradouro&quot;:&quot;Rua Santos Lemos&quot;,&quot;complemento&quot;:&quot;&quot;,&quot;bairro&quot;:&quot;Kayser&quot;,&quot;localidade&quot;:&quot;Caxias do Sul&quot;,&quot;uf&quot;:&quot;RS&quot;,&quot;unidade&quot;:&quot;&quot;,&quot;ibge&quot;:&quot;4305108&quot;,&quot;gia&quot;:&quot;&quot;}&#10;" />
+              <option name="size" value="165" />
+              <option name="time" value="608" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1756767981994" />
+          <option name="id" value="f9b2d032-fab6-4272-bc70-c89362f60802" />
+          <option name="request">
+            <requestState>
+              <option name="id" value="7c0b2c6a-3869-4362-84bc-e4d8ade4315d" />
+              <option name="method" value="GET" />
+              <option name="name" value="Draft" />
+              <option name="queryParams">
+                <list>
+                  <queryParamState>
+                    <option name="key" value="cep" />
+                    <option name="value" value="95096-390" />
+                  </queryParamState>
+                </list>
+              </option>
+              <option name="url" value="http://localhost:8080?cep=95096-390" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJjZXAiOiI5NTA5Ni0zOTAiLCJsb2dyYWRvdXJvIjoiUnVhIFNhbnRvcyBMZW1vcyIsImNvbXBsZW1lbnRvIjoiIiwiYmFpcnJvIjoiS2F5c2VyIiwibG9jYWxpZGFkZSI6IkNheGlhcyBkbyBTdWwiLCJ1ZiI6IlJTIiwidW5pZGFkZSI6IiIsImliZ2UiOiI0MzA1MTA4IiwiZ2lhIjoiIn0K" />
+              <option name="bodyString" value="{&#10;  &quot;cep&quot;: &quot;95096-390&quot;,&#10;  &quot;logradouro&quot;: &quot;Rua Santos Lemos&quot;,&#10;  &quot;complemento&quot;: &quot;&quot;,&#10;  &quot;bairro&quot;: &quot;Kayser&quot;,&#10;  &quot;localidade&quot;: &quot;Caxias do Sul&quot;,&#10;  &quot;uf&quot;: &quot;RS&quot;,&#10;  &quot;unidade&quot;: &quot;&quot;,&#10;  &quot;ibge&quot;: &quot;4305108&quot;,&#10;  &quot;gia&quot;: &quot;&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 01 Sep 2025 23:06:21 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Length" />
+                    <option name="value" value="165" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="f9b2d032-fab6-4272-bc70-c89362f60802" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;cep&quot;:&quot;95096-390&quot;,&quot;logradouro&quot;:&quot;Rua Santos Lemos&quot;,&quot;complemento&quot;:&quot;&quot;,&quot;bairro&quot;:&quot;Kayser&quot;,&quot;localidade&quot;:&quot;Caxias do Sul&quot;,&quot;uf&quot;:&quot;RS&quot;,&quot;unidade&quot;:&quot;&quot;,&quot;ibge&quot;:&quot;4305108&quot;,&quot;gia&quot;:&quot;&quot;}&#10;" />
+              <option name="size" value="165" />
+              <option name="time" value="134" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1756767983178" />
+          <option name="id" value="c2b8e6ab-74f4-422e-a166-c787241b2b34" />
+          <option name="request">
+            <requestState>
+              <option name="id" value="7c0b2c6a-3869-4362-84bc-e4d8ade4315d" />
+              <option name="method" value="GET" />
+              <option name="name" value="Draft" />
+              <option name="queryParams">
+                <list>
+                  <queryParamState>
+                    <option name="key" value="cep" />
+                    <option name="value" value="95096-390" />
+                  </queryParamState>
+                </list>
+              </option>
+              <option name="url" value="http://localhost:8080?cep=95096-390" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJjZXAiOiI5NTA5Ni0zOTAiLCJsb2dyYWRvdXJvIjoiUnVhIFNhbnRvcyBMZW1vcyIsImNvbXBsZW1lbnRvIjoiIiwiYmFpcnJvIjoiS2F5c2VyIiwibG9jYWxpZGFkZSI6IkNheGlhcyBkbyBTdWwiLCJ1ZiI6IlJTIiwidW5pZGFkZSI6IiIsImliZ2UiOiI0MzA1MTA4IiwiZ2lhIjoiIn0K" />
+              <option name="bodyString" value="{&#10;  &quot;cep&quot;: &quot;95096-390&quot;,&#10;  &quot;logradouro&quot;: &quot;Rua Santos Lemos&quot;,&#10;  &quot;complemento&quot;: &quot;&quot;,&#10;  &quot;bairro&quot;: &quot;Kayser&quot;,&#10;  &quot;localidade&quot;: &quot;Caxias do Sul&quot;,&#10;  &quot;uf&quot;: &quot;RS&quot;,&#10;  &quot;unidade&quot;: &quot;&quot;,&#10;  &quot;ibge&quot;: &quot;4305108&quot;,&#10;  &quot;gia&quot;: &quot;&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="1" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 01 Sep 2025 23:06:23 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Length" />
+                    <option name="value" value="165" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="c2b8e6ab-74f4-422e-a166-c787241b2b34" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;cep&quot;:&quot;95096-390&quot;,&quot;logradouro&quot;:&quot;Rua Santos Lemos&quot;,&quot;complemento&quot;:&quot;&quot;,&quot;bairro&quot;:&quot;Kayser&quot;,&quot;localidade&quot;:&quot;Caxias do Sul&quot;,&quot;uf&quot;:&quot;RS&quot;,&quot;unidade&quot;:&quot;&quot;,&quot;ibge&quot;:&quot;4305108&quot;,&quot;gia&quot;:&quot;&quot;}&#10;" />
+              <option name="size" value="165" />
+              <option name="time" value="136" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1756767984245" />
+          <option name="id" value="c801eef6-8648-4c33-a47c-d3b623bbb574" />
+          <option name="request">
+            <requestState>
+              <option name="id" value="7c0b2c6a-3869-4362-84bc-e4d8ade4315d" />
+              <option name="method" value="GET" />
+              <option name="name" value="Draft" />
+              <option name="queryParams">
+                <list>
+                  <queryParamState>
+                    <option name="key" value="cep" />
+                    <option name="value" value="95096-390" />
+                  </queryParamState>
+                </list>
+              </option>
+              <option name="url" value="http://localhost:8080?cep=95096-390" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJjZXAiOiI5NTA5Ni0zOTAiLCJsb2dyYWRvdXJvIjoiUnVhIFNhbnRvcyBMZW1vcyIsImNvbXBsZW1lbnRvIjoiIiwiYmFpcnJvIjoiS2F5c2VyIiwibG9jYWxpZGFkZSI6IkNheGlhcyBkbyBTdWwiLCJ1ZiI6IlJTIiwidW5pZGFkZSI6IiIsImliZ2UiOiI0MzA1MTA4IiwiZ2lhIjoiIn0K" />
+              <option name="bodyString" value="{&#10;  &quot;cep&quot;: &quot;95096-390&quot;,&#10;  &quot;logradouro&quot;: &quot;Rua Santos Lemos&quot;,&#10;  &quot;complemento&quot;: &quot;&quot;,&#10;  &quot;bairro&quot;: &quot;Kayser&quot;,&#10;  &quot;localidade&quot;: &quot;Caxias do Sul&quot;,&#10;  &quot;uf&quot;: &quot;RS&quot;,&#10;  &quot;unidade&quot;: &quot;&quot;,&#10;  &quot;ibge&quot;: &quot;4305108&quot;,&#10;  &quot;gia&quot;: &quot;&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="1" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 01 Sep 2025 23:06:24 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Length" />
+                    <option name="value" value="165" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="c801eef6-8648-4c33-a47c-d3b623bbb574" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;cep&quot;:&quot;95096-390&quot;,&quot;logradouro&quot;:&quot;Rua Santos Lemos&quot;,&quot;complemento&quot;:&quot;&quot;,&quot;bairro&quot;:&quot;Kayser&quot;,&quot;localidade&quot;:&quot;Caxias do Sul&quot;,&quot;uf&quot;:&quot;RS&quot;,&quot;unidade&quot;:&quot;&quot;,&quot;ibge&quot;:&quot;4305108&quot;,&quot;gia&quot;:&quot;&quot;}&#10;" />
+              <option name="size" value="165" />
+              <option name="time" value="136" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1756767985261" />
+          <option name="id" value="5f48df91-91ff-4df5-801a-f6befb112227" />
+          <option name="request">
+            <requestState>
+              <option name="id" value="7c0b2c6a-3869-4362-84bc-e4d8ade4315d" />
+              <option name="method" value="GET" />
+              <option name="name" value="Draft" />
+              <option name="queryParams">
+                <list>
+                  <queryParamState>
+                    <option name="key" value="cep" />
+                    <option name="value" value="95096-390" />
+                  </queryParamState>
+                </list>
+              </option>
+              <option name="url" value="http://localhost:8080?cep=95096-390" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJjZXAiOiI5NTA5Ni0zOTAiLCJsb2dyYWRvdXJvIjoiUnVhIFNhbnRvcyBMZW1vcyIsImNvbXBsZW1lbnRvIjoiIiwiYmFpcnJvIjoiS2F5c2VyIiwibG9jYWxpZGFkZSI6IkNheGlhcyBkbyBTdWwiLCJ1ZiI6IlJTIiwidW5pZGFkZSI6IiIsImliZ2UiOiI0MzA1MTA4IiwiZ2lhIjoiIn0K" />
+              <option name="bodyString" value="{&#10;  &quot;cep&quot;: &quot;95096-390&quot;,&#10;  &quot;logradouro&quot;: &quot;Rua Santos Lemos&quot;,&#10;  &quot;complemento&quot;: &quot;&quot;,&#10;  &quot;bairro&quot;: &quot;Kayser&quot;,&#10;  &quot;localidade&quot;: &quot;Caxias do Sul&quot;,&#10;  &quot;uf&quot;: &quot;RS&quot;,&#10;  &quot;unidade&quot;: &quot;&quot;,&#10;  &quot;ibge&quot;: &quot;4305108&quot;,&#10;  &quot;gia&quot;: &quot;&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 01 Sep 2025 23:06:25 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Length" />
+                    <option name="value" value="165" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="5f48df91-91ff-4df5-801a-f6befb112227" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;cep&quot;:&quot;95096-390&quot;,&quot;logradouro&quot;:&quot;Rua Santos Lemos&quot;,&quot;complemento&quot;:&quot;&quot;,&quot;bairro&quot;:&quot;Kayser&quot;,&quot;localidade&quot;:&quot;Caxias do Sul&quot;,&quot;uf&quot;:&quot;RS&quot;,&quot;unidade&quot;:&quot;&quot;,&quot;ibge&quot;:&quot;4305108&quot;,&quot;gia&quot;:&quot;&quot;}&#10;" />
+              <option name="size" value="165" />
+              <option name="time" value="134" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1756767986265" />
+          <option name="id" value="4927334b-9963-4b63-bd62-665a57ec5d1d" />
+          <option name="request">
+            <requestState>
+              <option name="id" value="7c0b2c6a-3869-4362-84bc-e4d8ade4315d" />
+              <option name="method" value="GET" />
+              <option name="name" value="Draft" />
+              <option name="queryParams">
+                <list>
+                  <queryParamState>
+                    <option name="key" value="cep" />
+                    <option name="value" value="95096-390" />
+                  </queryParamState>
+                </list>
+              </option>
+              <option name="url" value="http://localhost:8080?cep=95096-390" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJjZXAiOiI5NTA5Ni0zOTAiLCJsb2dyYWRvdXJvIjoiUnVhIFNhbnRvcyBMZW1vcyIsImNvbXBsZW1lbnRvIjoiIiwiYmFpcnJvIjoiS2F5c2VyIiwibG9jYWxpZGFkZSI6IkNheGlhcyBkbyBTdWwiLCJ1ZiI6IlJTIiwidW5pZGFkZSI6IiIsImliZ2UiOiI0MzA1MTA4IiwiZ2lhIjoiIn0K" />
+              <option name="bodyString" value="{&#10;  &quot;cep&quot;: &quot;95096-390&quot;,&#10;  &quot;logradouro&quot;: &quot;Rua Santos Lemos&quot;,&#10;  &quot;complemento&quot;: &quot;&quot;,&#10;  &quot;bairro&quot;: &quot;Kayser&quot;,&#10;  &quot;localidade&quot;: &quot;Caxias do Sul&quot;,&#10;  &quot;uf&quot;: &quot;RS&quot;,&#10;  &quot;unidade&quot;: &quot;&quot;,&#10;  &quot;ibge&quot;: &quot;4305108&quot;,&#10;  &quot;gia&quot;: &quot;&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="1" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 01 Sep 2025 23:06:26 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Length" />
+                    <option name="value" value="165" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="4927334b-9963-4b63-bd62-665a57ec5d1d" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;cep&quot;:&quot;95096-390&quot;,&quot;logradouro&quot;:&quot;Rua Santos Lemos&quot;,&quot;complemento&quot;:&quot;&quot;,&quot;bairro&quot;:&quot;Kayser&quot;,&quot;localidade&quot;:&quot;Caxias do Sul&quot;,&quot;uf&quot;:&quot;RS&quot;,&quot;unidade&quot;:&quot;&quot;,&quot;ibge&quot;:&quot;4305108&quot;,&quot;gia&quot;:&quot;&quot;}&#10;" />
+              <option name="size" value="165" />
+              <option name="time" value="134" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+      </list>
+    </option>
+  </component>
+</project>
